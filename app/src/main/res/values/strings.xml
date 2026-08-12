@@ -1,0 +1,29 @@
+<resources>
+    <!-- App -->
+    <string name="app_name" translatable="false">Password Manager</string>
+    <string name="create_password_label">CREATE PASSWORD</string>
+    <string name="developed_by">Developed by</string>
+
+    <string name="create_password_title">Stay protected</string>
+    <string name="create_password_subtitle">Create a unique and secure password.</string>
+
+    <!-- Labels -->
+    <string name="username_label">Username</string>
+    <string name="password_generated_label">Password</string>
+    <string name="allow_edit_password">Allow manual password editing</string>
+    <string name="password_length">Password length: %1$d</string>
+    <string name="password_type">Password Type</string>
+    <string name="include_characters">Include characters:</string>
+    <string name="uppercase">Uppercase</string>
+    <string name="lowercase">Lowercase</string>
+    <string name="numbers">Numbers</string>
+    <string name="symbols">Symbols</string>
+    <string name="password_strength">Password strength:</string>
+
+    <!-- Buttons -->
+    <string name="generate_password">Generate Password</string>
+    <string name="copy_password">Copy Password</string>
+
+    <!-- Toast -->
+    <string name="password_copied">Password copied!</string>
+</resources>

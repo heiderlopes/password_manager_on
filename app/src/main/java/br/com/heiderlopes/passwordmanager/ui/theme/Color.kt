@@ -1,0 +1,15 @@
+package br.com.heiderlopes.passwordmanager.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+val primaryLight = Color(0xFFED145B)
+val onPrimaryLight = Color(0xFFFFFFFF)
+val backgroundLight = Color(0xFFF7F7F7)
+val onBackgroundLight = Color(0xFF1A1A1A)
+val onSurfaceLight = Color(0xFF2B2B2B)
+
+val primaryDark = Color(0xFFED145B)
+val onPrimaryDark = Color(0xFFFFFFFF)
+val backgroundDark = Color(0xFF1E253A)
+val onBackgroundDark = Color(0xFFF5F5F5)
+val onSurfaceDark = Color(0xFFD0D0D0)

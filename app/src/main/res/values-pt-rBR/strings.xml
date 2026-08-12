@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Password Manager</string>
+    <string name="create_password_label">NOVA SENHA</string>
+    <string name="developed_by">Desenvolvido por</string>
+
+    <string name="create_password_title">Proteja seus acessos</string>
+    <string name="create_password_subtitle">Crie uma senha única e segura.</string>
+
+    <!-- Labels -->
+    <string name="username_label">Usuário</string>
+    <string name="password_generated_label">Senha</string>
+    <string name="allow_edit_password">Permitir editar senha manualmente</string>
+    <string name="password_length">Tamanho da senha: %1$d</string>
+    <string name="password_type">Tipo de Senha</string>
+    <string name="include_characters">Incluir caracteres:</string>
+    <string name="uppercase">Maiúsculas</string>
+    <string name="lowercase">Minúsculas</string>
+    <string name="numbers">Números</string>
+    <string name="symbols">Símbolos</string>
+    <string name="password_strength">Força da senha:</string>
+
+    <!-- Buttons -->
+    <string name="generate_password">Gerar Senha</string>
+    <string name="copy_password">Copiar senha</string>
+    <string name="password_copied">Senha copiada!</string>
+</resources>
