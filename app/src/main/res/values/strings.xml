@@ -1,9 +1,8 @@
 <resources>
     <!-- App -->
-    <string name="app_name" translatable="false">Password Manager</string>
+    <string name="app_name">Password Manager</string>
     <string name="create_password_label">CREATE PASSWORD</string>
     <string name="developed_by">Developed by</string>
-
     <string name="create_password_title">Stay protected</string>
     <string name="create_password_subtitle">Create a unique and secure password.</string>
 
@@ -19,11 +18,15 @@
     <string name="numbers">Numbers</string>
     <string name="symbols">Symbols</string>
     <string name="password_strength">Password strength:</string>
-
     <!-- Buttons -->
     <string name="generate_password">Generate Password</string>
     <string name="copy_password">Copy Password</string>
-
     <!-- Toast -->
     <string name="password_copied">Password copied!</string>
+    <string name="onboarding_title_1">Your passwords in one place</string>
+    <string name="onboarding_subtitle_1">Organize your accounts quickly and easily.</string>
+    <string name="onboarding_title_2">Create secure passwords</string>
+    <string name="onboarding_subtitle_2">Generate passwords using different combinations of characters.</string>
+    <string name="onboarding_title_3">Sync with Premium</string>
+    <string name="onboarding_subtitle_3">Sync your passwords across devices.</string>
 </resources>

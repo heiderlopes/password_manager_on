@@ -17,7 +17,8 @@ private val DarkColorScheme = darkColorScheme(
     background = backgroundDark,
     onBackground = onBackgroundDark,
     onSurfaceVariant = onSurfaceDark,
-)
+
+    )
 
 private val LightColorScheme = lightColorScheme(
     primary = primaryLight,
@@ -26,7 +27,6 @@ private val LightColorScheme = lightColorScheme(
     onBackground = onBackgroundLight,
     onSurfaceVariant = onSurfaceLight,
 )
-
 
 @Composable
 fun PasswordManagerTheme(

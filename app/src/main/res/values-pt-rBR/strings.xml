@@ -2,7 +2,6 @@
     <string name="app_name">Password Manager</string>
     <string name="create_password_label">NOVA SENHA</string>
     <string name="developed_by">Desenvolvido por</string>
-
     <string name="create_password_title">Proteja seus acessos</string>
     <string name="create_password_subtitle">Crie uma senha única e segura.</string>
 
@@ -18,9 +17,14 @@
     <string name="numbers">Números</string>
     <string name="symbols">Símbolos</string>
     <string name="password_strength">Força da senha:</string>
-
     <!-- Buttons -->
     <string name="generate_password">Gerar Senha</string>
     <string name="copy_password">Copiar senha</string>
     <string name="password_copied">Senha copiada!</string>
+    <string name="onboarding_title_1">Suas senhas em um só lugar</string>
+    <string name="onboarding_subtitle_1">Organize seus acessos de maneira simples e rápida.</string>
+    <string name="onboarding_title_2">Crie senhas seguras</string>
+    <string name="onboarding_subtitle_2">Gere senhas utilizando diferentes combinações de caracteres.</string>
+    <string name="onboarding_title_3">Sincronize com o Premium</string>
+    <string name="onboarding_subtitle_3">Sincronize suas senhas entre dispositivos.</string>
 </resources>
