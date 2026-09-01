@@ -24,3 +24,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "Password Manager"
 include(":app")
+ 
